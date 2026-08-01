@@ -1,0 +1,6 @@
+@_03_PayrollSystam_HostAddress = http://localhost:5195
+
+GET {{_03_PayrollSystam_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
